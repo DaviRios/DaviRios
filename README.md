@@ -59,6 +59,7 @@ I design services that are easy to maintain, easy to scale and enjoyable to work
       <h3>WR Motos</h3>
       <sub>MOTORCYCLE DEALERSHIP</sub>
       <p>Website for a motorcycle dealership with a searchable inventory of new and pre-owned bikes, filters by brand, price and model, and a direct path to contact.</p>
+      <img src="https://skillicons.dev/icons?i=astro,ts,js,css,vercel&perline=6" height="32" alt="Astro, TypeScript, JavaScript, CSS, Vercel"/>
       <p><a href="https://wrmotos.vercel.app/"><b>Live site</b></a></p>
     </td>
     <td width="50%" valign="top">
@@ -66,6 +67,7 @@ I design services that are easy to maintain, easy to scale and enjoyable to work
       <h3>Soi's Garden</h3>
       <sub>REAL ESTATE LANDING PAGE · FICTIONAL BUILDER</sub>
       <p>Landing page for a residential building from a fictional construction company, with an interactive 3D view of the building, floor plans and scheduling for visits.</p>
+      <img src="https://skillicons.dev/icons?i=astro,ts,threejs,vitest,vercel&perline=6" height="32" alt="Astro, TypeScript, Three.js, Vitest, Vercel"/>
       <p><a href="https://sois-garden.vercel.app/"><b>Live site</b></a> &nbsp;·&nbsp; <a href="https://github.com/DaviRios/sois-garden"><b>Source</b></a></p>
     </td>
   </tr>
